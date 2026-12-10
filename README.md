@@ -6,17 +6,17 @@ Rihla is a Qibla compass, prayer times and Islamic calendar app for Android. Thi
 
 | | |
 |---|---|
-| File | `rihla-1.0.0.apk` |
-| Version | 1.0.0 (version code 1) |
+| File | `rihla-1.1.0.apk` |
+| Version | 1.1.0 (version code 3) |
 | Size | 73.3 MB |
 | Needs | Android 7.0 (API level 24) or newer |
-| SHA-256 | `6db7b8a0f0ae0fa49cfb243c38e229afd6c1d71a299d7f1c08e7601cbddcd2ce` |
+| SHA-256 | `0818bc6b0910592ec0589566dbeac095bf8ffe6918ea1961b2c387775e8ce261` |
 
-Get the file from the [latest release](../../releases/latest). Each release also attaches `rihla-1.0.0.apk.sha256`.
+Get the file from the [latest release](../../releases/latest). Each release also attaches `rihla-1.1.0.apk.sha256`.
 
 ## Install
 
-1. Download `rihla-1.0.0.apk` to your phone.
+1. Download `rihla-1.1.0.apk` to your phone.
 2. Tap the file. If Android asks, allow installs from this app: **Settings → Apps → Special access → Install unknown apps**, then pick your browser or file manager.
 3. Tap **Install**, then **Open**.
 4. On the first start, allow location. Rihla uses it for the Qibla direction and the prayer times. The app also asks for notification and alarm permission. The adhan alarm is optional.
@@ -29,11 +29,11 @@ Do this before you install. It proves the download is complete and not changed.
 
 Linux or macOS:
 
-    sha256sum rihla-1.0.0.apk
+    sha256sum rihla-1.1.0.apk
 
 Windows PowerShell:
 
-    Get-FileHash rihla-1.0.0.apk -Algorithm SHA256
+    Get-FileHash rihla-1.1.0.apk -Algorithm SHA256
 
 The output must match the SHA-256 value above.
 
