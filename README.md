@@ -10,7 +10,7 @@ Rihla is a Qibla compass, prayer times and Islamic calendar app for Android. Thi
 | Version | 1.0.0 (version code 1) |
 | Size | 73.6 MB |
 | Needs | Android 7.0 (API level 24) or newer |
-| SHA-256 | `88fe333e1bdc6788a6ad4a8ffd502e9b58a6bcce9505f1f7aea8475753a3c21d` |
+| SHA-256 | `bf4a4e78d220c56bbf7b8fa4f6537c8912cf3c2762d7e8015cddaa93462619a1` |
 
 Get the file from the [latest release](../../releases/latest). Each release also attaches `rihla-1.0.0.apk.sha256`.
 
@@ -40,6 +40,8 @@ The output must match the SHA-256 value above.
 ## Updates
 
 Rihla does not update itself. When a new release appears here, install it over the old one. Your settings are kept.
+
+Open **Settings → About** in Rihla and tap **Check for updates**. The app looks here once a day on its own, and shows the new version when there is one. It opens the release page in your browser; you install the file yourself.
 
 **Moving to Google Play later:** the Play version is signed with a different key. If you install from Play on a phone that has this APK, uninstall Rihla first. That erases your saved settings.
 
